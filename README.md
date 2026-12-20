@@ -1,16 +1,47 @@
-## Hi there 👋
+Hey there, I'm Vanessa Oketch! 👋
 
-<!--
-**Vanessa7820/Vanessa7820** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering Student |  Full-Stack Developer
 
-Here are some ideas to get you started:
+💻 Welcome to my GitHub!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Software Engineering student passionate about technology, problem-solving and building software solutions that make a difference.
+
+I'm continuously learning, experimenting with new technologies and developing projects that strengthen my programming and software development skills.
+
+🚀 Technologies & Tools
+
+- Java
+- Python
+- C
+- SQL
+- HTML5
+- CSS3
+- Kotlin
+
+👩‍💻 What I'm Working On
+
+- Strengthening my software development skills.
+- Exploring full-stack development.
+- Building practical software projects.
+- Improving my problem-solving abilities.
+- Learning through collaboration and open-source contributions.
+
+📌 Featured Projects
+
+- JAVA BEGINNERS GUIDE – Learning resources for Java programming.
+- Java-s-guide – Java programming practice.
+- Web Assignment – Web development project.
+- Student Registration – Android application development using Kotlin.
+
+🎯 My Goals
+
+To become a skilled Full-Stack Software Engineer, contribute to meaningful projects and grow through real-world software development experiences.
+
+🤝 Let's Connect
+
+- GitHub: "@Vanessa7820" (https://github.com/Vanessa7820)
+- LinkedIn: https://www.linkedin.com/in/vanessa-oketch-7b79a534a
+
+---
+
+⭐ Always learning. Always building. Always growing.
