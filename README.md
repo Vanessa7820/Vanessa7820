@@ -47,3 +47,32 @@ To become a skilled Full-Stack Software Engineer, contribute to meaningful proje
 ---
 
 ⭐ Always learning. Always building. Always growing.
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Vanessa7820&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vanessa7820&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+
+</div>
+
+---
+
+## 🐍 My GitHub Contribution Journey
+
+<div align="center">
+
+![Contribution Snake](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg)
+
+</div>
+
+---
+
+<div align="center">
+
+**Thanks for visiting my profile! 💜**
+
+</div>
